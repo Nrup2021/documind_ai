@@ -35,6 +35,16 @@ using that evidence. The backend validates citations against the retrieved
 passages. Ollama runs on the computer hosting FastAPI; the Flutter app talks
 to FastAPI, not directly to Ollama.
 
+
+## Screenshots
+
+<img width="1018" height="700" alt="1_Library_Screen_Initial" src="https://github.com/user-attachments/assets/bb558306-fc59-4d58-994f-4f2559d7e881" />
+<img width="1024" height="696" alt="2_Chat_Screen_Initial" src="https://github.com/user-attachments/assets/92d40253-bde8-496e-ac95-44ae73bda559" />
+<img width="1025" height="697" alt="3_Library_after_doc_attached" src="https://github.com/user-attachments/assets/317e9ccf-cdf5-41fd-b06d-b4017996689a" />
+<img width="1068" height="790" alt="4_Chat_screen_ask_question_get_answer" src="https://github.com/user-attachments/assets/71bd42c8-ae9b-4d03-be61-3c97b241d5a6" />
+<img width="668" height="973" alt="pdf_ss" src="https://github.com/user-attachments/assets/01ca83ff-a489-459b-8347-4a9ca641d6b9" />
+
+
 ## Run the app locally
 
 PDF embeddings and answers run on the computer hosting the FastAPI backend.
